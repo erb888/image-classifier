@@ -1,4 +1,4 @@
-# !pip install -Uqq fastai
+%pip install -Uqq fastai
 
 __all__ = ['is_cat', 'learn', 'classify_image', 'categories', 'image', 'label', 'examples', 'intf']
 
