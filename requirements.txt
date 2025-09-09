@@ -15,7 +15,7 @@ anyio==4.10.0
     # via
     #   gradio
     #   httpx
-    #   starlette
+    #   starle
     #   watchfiles
 beartype==0.21.0
     # via plum-dispatch
