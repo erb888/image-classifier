@@ -2,4 +2,4 @@ typer==0.9.0          # or 0.12.5 if you pick Modern
 thinc<8.3             # only for Legacy
 weasel==0.3.4         # only for Legacy
 cloudpathlib==0.16.0  # only for Legacy
-markupsafe==2.1.3     # only for Legacy
+markupsafe==2.1.3     # only for Leg
