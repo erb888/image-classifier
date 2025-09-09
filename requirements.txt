@@ -186,7 +186,7 @@ pandas==2.2.2
     #   -r requirements.in
     #   fastai
     #   gradio
-pillow==11.3.0
+pillow<11.0
     # via
     #   fastai
     #   gradio
