@@ -152,7 +152,7 @@ murmurhash==1.0.13
     #   thinc
 networkx==3.5
     # via torch
-numpy==1.9
+numpy==1.26.4
     # via
     #   -r requirements.in
     #   blis
