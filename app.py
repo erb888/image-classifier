@@ -20,7 +20,7 @@ def is_cat(x):
     return x[0].isupper()
 
 
-# In[5]:
+# In[5]
 
 
 # export 
