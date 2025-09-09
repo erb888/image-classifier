@@ -180,7 +180,7 @@ packaging==25.0
     #   spacy
     #   thinc
     #   weasel
-pandas==2.3.2
+pandas==2.2.2
     # via
     #   -r requirements.in
     #   fastai
@@ -250,11 +250,11 @@ ruff==0.12.12
     # via gradio
 safehttpx==0.1.6
     # via gradio
-scikit-learn==1.7.1
+scikit-learn==1.4.2
     # via
     #   -r requirements.in
     #   fastai
-scipy==1.16.1
+scipy==1.11.4
     # via
     #   -r requirements.in
     #   fastai
@@ -295,12 +295,12 @@ threadpoolctl==3.6.0
     # via scikit-learn
 tomlkit==0.13.3
     # via gradio
-torch==2.2.2
+torch==2.3.1
     # via
     #   -r requirements.in
     #   fastai
     #   torchvision
-torchvision==0.17.2
+torchvision==0.18.1
     # via
     #   -r requirements.in
     #   fastai
@@ -309,7 +309,7 @@ tqdm==4.67.1
     #   -r requirements.in
     #   huggingface-hub
     #   spacy
-typer<0.10.0
+typer==0.12.5
     # via
     #   -r requirements.in
     #   gradio
