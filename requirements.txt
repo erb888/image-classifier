@@ -309,7 +309,7 @@ tqdm==4.67.1
     #   -r requirements.in
     #   huggingface-hub
     #   spacy
-typer<0.10
+typer<0.10.0
     # via
     #   -r requirements.in
     #   gradio
