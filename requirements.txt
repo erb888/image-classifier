@@ -19,7 +19,7 @@ anyio==4.10.0
     #   watchfiles
 beartype==0.21.0
     # via plum-dispatch
-blis==1.3.0
+blis>=0.7.8,<0.8.0
     # via thinc
 brotli==1.1.0
     # via gradio
