@@ -42,7 +42,7 @@ def classify_image(img):
 # export 
 image = gr.Image()
 label = gr.Label()
-examples = ['dogg.jpg', 'horse.jpg']
+examples = ['dogg.jpg', 'horse.jpg', 'cat.jpg']
 
 intf = gr.Interface(fn=classify_image, inputs=image, outputs=label, examples=examples)
 intf.launch(inline=False)
